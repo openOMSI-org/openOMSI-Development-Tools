@@ -1,5 +1,5 @@
-//! Updates from the project's GitHub releases, the way openOMSI and openMapper update
-//! themselves: the newest release is looked for when the app starts; depending on the setting
+//! Updates from the project's GitHub releases, the way openOMSI updates
+//! itself: the newest release is looked for when the app starts; depending on the setting
 //! it is offered, or installed at once; the download is checked against the SHA-256 GitHub
 //! lists for it before anything is replaced.
 //!
